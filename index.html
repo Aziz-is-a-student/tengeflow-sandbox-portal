@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Tenge Sandbox Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page portal-page">
+    <section class="login-card">
+      <div class="brand-row">
+        <img src="assets/tengeflow-logo.png" alt="TengeFlow logo" class="brand-logo" />
+        <div>
+          <p class="eyebrow">Integration Partner Access</p>
+          <h1>Digital Tenge Sandbox Portal</h1>
+        </div>
+      </div>
+
+      <p class="subtitle">API Compatibility Testing Environment</p>
+
+      <div class="notice info">
+        <strong>Mandatory verification:</strong> all integration partners must confirm API access before <strong>18:00 today</strong> to avoid delays in the sandbox testing cycle.
+      </div>
+
+      <form id="loginForm" autocomplete="off">
+        <label for="email">Corporate Email</label>
+        <input type="email" id="email" placeholder="name@tengeflow.kz" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required />
+
+        <button type="submit">Login to Sandbox</button>
+      </form>
+
+      <p class="footer-text">For authorized integration partners only.</p>
+      <p class="micro-note">Educational simulation mockup. No data is collected or stored.</p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('email').value = '';
+      document.getElementById('password').value = '';
+      window.location.href = 'awareness.html';
+    });
+  </script>
+</body>
+</html>
